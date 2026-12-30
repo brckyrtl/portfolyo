@@ -1,0 +1,93 @@
+:root {
+  --arka: #f7f7f5;
+  --yazi: #1d2327;
+  --kart: #ffffff;
+  --vurgu: #0f766e;
+  --cizgi: #dedfda;
+}
+
+:root.koyu {
+  --arka: #12171a;
+  --yazi: #e8ebe9;
+  --kart: #1b2226;
+  --vurgu: #5eead4;
+  --cizgi: #2e383d;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--arka);
+  color: var(--yazi);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+a { color: var(--vurgu); }
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px max(16px, calc((100% - 900px) / 2));
+  background: var(--arka);
+  border-bottom: 1px solid var(--cizgi);
+}
+
+.logo { font-weight: 700; text-decoration: none; color: var(--yazi); }
+
+nav { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+nav a { text-decoration: none; color: var(--yazi); }
+nav a:hover { color: var(--vurgu); }
+
+button {
+  font: inherit;
+  cursor: pointer;
+  padding: 4px 12px;
+  background: var(--kart);
+  color: var(--yazi);
+  border: 1px solid var(--cizgi);
+  border-radius: 6px;
+}
+
+main { max-width: 932px; margin: 0 auto; padding: 0 16px; }
+
+section { padding: 64px 0; scroll-margin-top: 80px; }
+
+h1 { font-size: clamp(2.2rem, 8vw, 4rem); line-height: 1.15; }
+h2 { margin-bottom: 16px; }
+
+.alt { font-size: 1.2rem; margin: 12px 0 24px; }
+
+.buton {
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--vurgu);
+  color: var(--arka);
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.yetenekler { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin-top: 16px; }
+.yetenekler li { padding: 4px 14px; border: 1px solid var(--cizgi); border-radius: 99px; }
+
+.kartlar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+article {
+  background: var(--kart);
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+footer { text-align: center; padding: 24px; border-top: 1px solid var(--cizgi); }
